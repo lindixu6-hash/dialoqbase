@@ -2,6 +2,10 @@
   "name": "dialoqbase",
   "version": "1.11.5",
   "description": "Create chatbots with ease",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=20 <21"
+  },
   "scripts": {
     "ui:dev": "pnpm run --filter ui dev",
     "widget:dev": "pnpm run --filter widget dev",
@@ -13,7 +17,8 @@
     "build:widget": "pnpm run --filter widget build",
     "docs:dev": "vitepress dev docs --port 5323",
     "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:preview": "vitepress preview docs",
+    "verify:recovery": "node scripts/verify-public-recovery.mjs"
   },
   "keywords": [],
   "author": "n4ze3m",
