@@ -13,6 +13,7 @@ assert.equal(read(".nvmrc").trim(), "20.19.5");
 assert.match(read("pnpm-lock.yaml"), /^lockfileVersion: '9\.0'$/m);
 assert.match(workflow, /^permissions:\n  contents: read$/m);
 assert.match(workflow, /PUPPETEER_SKIP_DOWNLOAD: "true"/);
+assert.match(workflow, /package-manager-cache: false/);
 assert.match(workflow, /pnpm install --frozen-lockfile/);
 assert.match(workflow, /pnpm --filter server db/);
 assert.match(workflow, /pnpm build/);
